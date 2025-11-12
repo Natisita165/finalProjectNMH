@@ -1,0 +1,28 @@
+<div style="padding:30px; max-width:500px; margin:auto; background:#fff3f0; border-radius:15px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+  <h2 style="color:#ff7e5f; margin-bottom:20px;">{{ editMode ? 'Editar Película' : 'Nueva Película' }}</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()" style="display:flex; flex-direction:column; gap:15px;">
+    <input formControlName="title" placeholder="Título" style="padding:10px; border-radius:8px; border:1px solid #ffbfa0;">
+    <input formControlName="director" placeholder="Director" style="padding:10px; border-radius:8px; border:1px solid #ffbfa0;">
+    <input formControlName="year" type="number" placeholder="Año" style="padding:10px; border-radius:8px; border:1px solid #ffbfa0;">
+    <textarea formControlName="description" placeholder="Descripción" style="padding:10px; border-radius:8px; border:1px solid #ffbfa0;"></textarea>
+    <select formControlName="status" style="padding:10px; border-radius:8px; border:1px solid #ffbfa0;">
+      <option value="active">Activo</option>
+      <option value="inactive">Inactivo</option>
+    </select>
+
+    <div style="display:flex; gap:10px; justify-content:flex-end;">
+      <button type="submit" 
+              style="padding:8px 15px; background:#ff7e5f; color:white; border:none; border-radius:10px; cursor:pointer; font-weight:bold; transition:0.3s;"
+              (mouseenter)="changeButtonColor($event,'#feb47b')" 
+              (mouseleave)="changeButtonColor($event,'#ff7e5f')">
+        {{ editMode ? 'Actualizar' : 'Guardar' }}
+      </button>
+      <button type="button" 
+              style="padding:8px 15px; background:#ddd; color:#555; border:none; border-radius:10px; cursor:pointer; font-weight:bold;" 
+              (click)="cancel()">
+        Cancelar
+      </button>
+    </div>
+  </form>
+</div>

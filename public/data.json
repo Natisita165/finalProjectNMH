@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "The Matrix",
+    "director": "The Wachowskis",
+    "year": 1999,
+    "description": "A hacker discovers reality is a simulation.",
+    "status": "active"
+  },
+  {
+    "id": "2",
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "description": "A thief who steals corporate secrets through dream-sharing technology.",
+    "status": "active"
+  },
+  {
+    "id": "3",
+    "title": "Wicked",
+    "director": "Jhon M. Chu",
+    "year": 2024,
+    "description": "A movie based on the famous Brodway Show Wicked, divided in 2 movies.",
+    "status": "active"
+  }
+]

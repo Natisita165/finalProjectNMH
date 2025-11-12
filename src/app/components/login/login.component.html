@@ -1,0 +1,29 @@
+<div style="padding:50px; display:flex; justify-content:center; align-items:center; min-height:80vh; background: linear-gradient(to right, #ffecd1, #ff7e5f);">
+  
+  <div style="background:#fff; padding:40px; border-radius:20px; width:350px; box-shadow:0 8px 20px rgba(0,0,0,0.15); display:flex; flex-direction:column; align-items:center;">
+    
+    <h2 style="color:#ff7e5f; font-weight:bold; margin-bottom:25px;">Iniciar Sesión</h2>
+    
+    <form [formGroup]="form" (ngSubmit)="submit()" style="width:100%; display:flex; flex-direction:column; gap:15px;">
+      <input formControlName="username" placeholder="Usuario" 
+             style="padding:12px; border-radius:10px; border:1px solid #ffbfa0; font-size:1em;">
+      
+      <input type="password" formControlName="password" placeholder="Contraseña" 
+             style="padding:12px; border-radius:10px; border:1px solid #ffbfa0; font-size:1em;">
+      
+      <div *ngIf="error" style="color:red; font-weight:bold; text-align:center;">{{ error }}</div>
+      
+      <button type="submit" 
+              style="padding:12px; background:#ff7e5f; color:white; border:none; border-radius:15px; cursor:pointer; font-weight:bold; font-size:1em; transition:0.3s;"
+              (mouseenter)="changeButtonColor($event,'#feb47b')" 
+              (mouseleave)="changeButtonColor($event,'#ff7e5f')">
+        Entrar
+      </button>
+    </form>
+
+    <div style="margin-top:15px; font-size:0.9em; color:#555; text-align:center;">
+      Usuario: <b>admin</b> | Contraseña: <b>1234</b>
+    </div>
+
+  </div>
+</div>
